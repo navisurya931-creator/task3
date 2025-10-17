@@ -1,0 +1,23 @@
+
+th{
+    text-align: right;
+}
+td{
+    color:white ;
+    font-size: x-small;
+    font-style: bold;
+}
+table{
+    border: dotted;
+    
+    color:black}
+body{
+    background-image:url(green.png) ;
+    background-size:cover;
+    
+}
+td{
+   height: 20px;
+   width: 40px;
+
+}
